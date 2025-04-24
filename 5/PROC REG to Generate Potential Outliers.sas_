@@ -1,0 +1,74 @@
+/*st105s02.sas*/  /*Part A*/
+ods graphics on; /* Activa la generación de gráficos ODS (Output Delivery System) */
+ods output RSTUDENTBYPREDICTED=Rstud /* Guarda el gráfico RSTUDENT vs Predicted en el conjunto de datos Rstud */
+           COOKSDPLOT=Cook          /* Guarda el gráfico de Cook's D en el conjunto de datos Cook */
+           DFFITSPLOT=Dffits        /* Guarda el gráfico de DFFITS en el conjunto de datos Dffits */
+           DFBETASPANEL=Dfbs;       /* Guarda el panel de DFBETAS en el conjunto de datos Dfbs */
+
+proc reg data=STAT1.BodyFat2 
+         plots(only label)=
+              (RSTUDENTBYPREDICTED /* Incluye el gráfico RSTUDENT vs Predicted */
+               COOKSD              /* Incluye el gráfico de Cook's D */
+               DFFITS              /* Incluye el gráfico de DFFITS */
+               DFBETAS);           /* Incluye el panel de DFBETAS */
+   FORWARD: model PctBodyFat2
+                 = Abdomen Weight Wrist Forearm; /* Define el modelo FORWARD con PctBodyFat2 como variable dependiente y Abdomen, Weight, Wrist y Forearm como variables independientes */
+   id Case; /* Utiliza la variable Case para identificar observaciones individuales en los gráficos */
+   title 'FORWARD Model - Plots of Diagnostic Statistics'; /* Establece el título para los gráficos de diagnóstico */
+run;
+quit;
+
+
+/*
+
+
+1. En el gráfico de dispersión de RStudent por Predicted para PctBodyFat2, 
+solo un número modesto de observaciones se encuentran a más de dos unidades de error estándar de la media de 0.
+
+
+2.En el gráfico de Cook's D para PctBodyFat2, 
+hay 10 valores atípicos etiquetados, pero la observación 39 es claramente la más extrema.
+
+
+3. En el gráfico de Diagnósticos de Influencia para PctBodyFat2, 
+se muestra que las mismas observaciones son influyentes según la estadística DFFITS.
+
+
+4.En el gráfico de panel, los DFBETAS son particularmente altos 
+para la observación 39 en los parámetros de Peso y Circunferencia del Antebrazo.
+
+
+
+*/
+
+
+/*st105s02.sas*/  /*Part B*/
+data influential;
+/*  Merge datasets from above.*/
+    merge Rstud /* Une los conjuntos de datos Rstud */
+          Cook  /* Une los conjuntos de datos Cook */
+          Dffits/* Une los conjuntos de datos Dffits */
+          Dfbs; /* Une los conjuntos de datos Dfbs */
+    by observation; /* Realiza la unión por la variable observation */
+
+/*  Flag observations that have exceeded at least one cutpoint;*/
+    if (ABS(Rstudent)>3) or (Cooksdlabel ne ' ') or Dffitsout then flag=1; /* Marca las observaciones que exceden al menos un punto de corte */
+    array dfbetas{*} _dfbetasout: ; /* Crea un array para los valores DFBETAS */
+    do i=2 to dim(dfbetas);
+        if dfbetas{i} then flag=1; /* Marca las observaciones que exceden los puntos de corte en DFBETAS */
+    end;
+
+/*  Set to missing values of influence statistics for those*/
+/*  who have not exceeded cutpoints;*/
+    if ABS(Rstudent)<=3 then RStudent=.; /* Establece los valores de Rstudent a missing si no exceden el punto de corte */
+    if Cooksdlabel eq ' ' then CooksD=.; /* Establece los valores de CooksD a missing si no exceden el punto de corte */
+
+/*  Subset only observations that have been flagged.*/
+    if flag=1; /* Filtra solo las observaciones que han sido marcadas */
+    drop i flag; /* Elimina las variables temporales i y flag */
+run;
+
+proc print data=influential;
+    id observation ID1; /* Identifica las observaciones con las variables observation e ID1 */
+    var Rstudent CooksD Dffitsout _dfbetasout:; /* Muestra las variables Rstudent, CooksD, Dffitsout y los valores de _dfbetasout */
+run;

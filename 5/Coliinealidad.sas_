@@ -1,0 +1,25 @@
+
+
+ods graphics off;
+
+
+PROC REG DATA=stat1.bodyfat2;
+
+FULLMDL: model PctBodyFat2 = 
+                   Age Weight Height
+                   Neck Chest Abdomen Hip Thigh
+                   Knee Ankle Biceps Forearm Wrist
+                   / vif;
+        title 'Colinealidad -- Full Model';
+        run;
+        quit;
+        ods graphics on;
+                
+                
+/*
+Parece haber una alta colinealidad con Peso, 
+Cadera y Abdomen. Pecho y Muslo están por debajo del límite, 
+pero son más grandes que los otros que no superan 5.
+
+*/
+
