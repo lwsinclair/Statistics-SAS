@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_simple_linear_reg",
+  "source_file": "2/Simple Linear Regression Model.sas",
+  "source_blob_sha": "f9f26178cf4e396ea1c4736eceea35c2702e75c1",
+  "source_commit": "ea9984e662b9ced3e682031d92b09ea361685da2",
+  "tier": "real_data",
+  "notes": "Simple linear regression of PctBodyFat2 on Weight with diagnostic plots. Mock BodyFat2 datalines: 40 rows."
+}

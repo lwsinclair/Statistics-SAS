@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-05-11T13:59:20Z",
+  "_captured_run_id": "r_019e1755c1ff7ad1841a814d6aae844e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.BodyFat2",
+    "NOTE: PROC CORR data=work.BodyFat2",
+    "NOTE: PICTURE correlations defined",
+    "NOTE: PROC PRINT data=pearson",
+    "NOTE: DATA bigcorr"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,30 @@
+                                                Safety Data Frequencies                                                 
+
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+UNSAFE    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+0                19     63.33           19        63.33
+1                11     36.67           30       100.00
+
+                                   Cumulative    Cumulative
+TYPE     Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+SUV             11     36.67           11        36.67
+Sedan           11     36.67           22        73.33
+Truck            8     26.67           30       100.00
+
+                                          Cumulative    Cumulative
+REGION          Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+Asia                    9     30.00            9        30.00
+Europe                 11     36.67           20        66.67
+NorthAmerica           10     33.33           30       100.00
+
+                                    Cumulative    Cumulative
+SIZE      Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Large            10     33.33           10        33.33
+Medium           10     33.33           20        66.67
+Small            10     33.33           30       100.00

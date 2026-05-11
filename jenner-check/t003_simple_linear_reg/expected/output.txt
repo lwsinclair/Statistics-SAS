@@ -1,0 +1,21 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                            Dependent Variable: PctBodyFat2                                             
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1        44.12161     44.12161      0.51    0.4790
+Error                  38      3280.00214     86.31585                    
+Corrected Total        39      3324.12375                                 
+
+Root MSE           9.29063    R-Square            0.0133
+Dependent Mean      17.68750    Adj R-Sq           -0.0127
+Coeff Var         52.52654
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1   9.59753        11.41027      0.84    0.4055
+weight            1   0.04604         0.06440      0.71    0.4790
+

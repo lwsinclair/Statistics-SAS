@@ -1,0 +1,52 @@
+The GLMSELECT Procedure
+
+
+Dependent Variable: PCTBODYFAT2
+
+
+Number of Observations Used: 30
+
+                                             Stepwise Selection Summary                                              
+
+    Step    Action    Effect  Number Effects In  R-Square  Adj R-Sq       AIC      AICC       BIC       SBC      C(p)
+--------  --------  --------  -----------------  --------  --------  --------  --------  --------  --------  --------
+       1   Entered   ABDOMEN                  1    0.3371    0.3135  109.9926  110.4371  110.3934  112.7950   19.5575
+       2   Entered    HEIGHT                  2    0.5516    0.5184  100.2682  101.1913  102.1072  104.4718    6.8199
+
+                  Parameter Estimates                  
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------------  --------  --------
+Intercept  41.97385        23.56672      1.78    0.0862
+ABDOMEN     0.73267         0.13262      5.52    <.0001
+HEIGHT     -1.28642         0.35802     -3.59    0.0013
+
+R-Square            0.5516    Adj R-Sq            0.5184
+
+
+The GLMSELECT Procedure
+
+
+Dependent Variable: PCTBODYFAT2
+
+
+Number of Observations Used: 30
+
+                                              Forward Selection Summary                                              
+
+    Step    Action    Effect  Number Effects In  R-Square  Adj R-Sq       AIC      AICC       BIC       SBC      C(p)
+--------  --------  --------  -----------------  --------  --------  --------  --------  --------  --------  --------
+       1   Entered   ABDOMEN                  1    0.3371    0.3135  109.9926  110.4371  110.3934  112.7950   19.5575
+       2   Entered    HEIGHT                  2    0.5516    0.5184  100.2682  101.1913  102.1072  104.4718    6.8199
+
+                  Parameter Estimates                  
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------------  --------  --------
+Intercept  41.97385        23.56672      1.78    0.0862
+ABDOMEN     0.73267         0.13262      5.52    <.0001
+HEIGHT     -1.28642         0.35802     -3.59    0.0013
+
+R-Square            0.5516    Adj R-Sq            0.5184
+
+

@@ -1,0 +1,59 @@
+
+PROC PRINT: work.German
+-------------------------------------------------------------------------------
+
+  Obs      GROUP  CHANGE
+-----  ---------  ------
+    1  Treatment     5.4
+    2  Treatment     4.8
+    3  Treatment     6.1
+    4  Treatment     3.9
+    5  Treatment     5.7
+    6  Treatment     4.2
+    7  Treatment       6
+    8  Treatment     5.1
+    9  Treatment     4.5
+   10  Treatment     5.9
+   11  Treatment     3.7
+   12  Treatment     5.3
+   13  Treatment     4.6
+   14  Treatment     6.2
+   15  Treatment       5
+   16  Control       3.8
+   17  Control       4.1
+   18  Control       3.2
+   19  Control       4.5
+   20  Control       3.9
+   21  Control         4
+   22  Control       3.5
+   23  Control       4.3
+   24  Control       3.7
+   25  Control       4.2
+   26  Control       3.4
+   27  Control       4.6
+   28  Control         3
+   29  Control       4.4
+   30  Control       3.6
+
+-------------------------------------------------------------------------------
+
+               The TTEST Procedure                
+                Variable:  change                 
+
+group              N      Mean   Std Dev   Std Err
+----------  --------  --------  --------  --------
+Treatment         15    5.0933    0.8049    0.2078
+Control           15    3.8800    0.4814    0.1243
+Diff (1-2)              1.2133                    
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            28      5.01    <.0001
+Satterthwaite  Unequal        22.9      5.01    <.0001
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      2.80    0.0642
+

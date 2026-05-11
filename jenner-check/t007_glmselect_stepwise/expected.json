@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-05-11T13:59:20Z",
+  "_captured_run_id": "r_019e1755c4f677e3a2bc1b03f94b28cf",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.BodyFat2",
+    "NOTE: PROC GLMSELECT data=work.bodyfat2",
+    "NOTE: PROC GLMSELECT statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

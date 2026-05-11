@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_proc_corr",
+  "source_file": "3/PROC-CORR-DescribeRelationshipContinuous Variables.sas",
+  "source_blob_sha": "1cf5c3fa5e5ba4129b65fd393de78d587f40a4bc",
+  "source_commit": "ea9984e662b9ced3e682031d92b09ea361685da2",
+  "tier": "real_data",
+  "notes": "PROC CORR with nosimple/best/out, PROC FORMAT picture with prefix mask, DATA step filtering correlations with an array and dim(), PROC PRINT with where _type_='CORR'. Mock BodyFat2: 25 rows with full predictor set."
+}

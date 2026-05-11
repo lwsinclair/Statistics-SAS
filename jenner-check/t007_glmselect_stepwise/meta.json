@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_glmselect_stepwise",
+  "source_file": "4/PROC GLMSELECT to Perform Stepwise Selection.sas",
+  "source_blob_sha": "1440f10c2d4c95165bed070a458cd77fe84fdc0a",
+  "source_commit": "ea9984e662b9ced3e682031d92b09ea361685da2",
+  "tier": "real_data",
+  "notes": "PROC GLMSELECT with SELECTION=STEPWISE and SELECTION=FORWARD, SELECT=SL criterion over 13 anthropometric predictors. Mock BodyFat2: 30 rows."
+}

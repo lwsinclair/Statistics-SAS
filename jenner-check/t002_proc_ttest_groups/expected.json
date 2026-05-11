@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-05-11T13:59:20Z",
+  "_captured_run_id": "r_019e174b50817ed0bb2e045ce9e99826",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.German",
+    "NOTE: PROC PRINT data=work.German",
+    "NOTE: PROC TTEST data=work.German"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,34 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 200.
+NOTE: DATA work.BodyFat2
+
+NOTE: Processing inline DATALINES (25 lines)
+
+NOTE: Read 25 rows from DATALINES.
+NOTE: Wrote work.BodyFat2 (25 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS Graphics is OFF.
+NOTE: PROC CORR data=work.BodyFat2
+
+NOTE: Output dataset written to: ./work/pearson.avro
+NOTE: PROC FORMAT library=WORK
+
+NOTE: PICTURE correlations defined (3 ranges)
+NOTE: PROC PRINT data=pearson
+
+NOTE: PROC PRINT completed: 13 observations printed, 14 variables
+NOTE: DATA bigcorr
+
+
+NOTE: Read 16 rows from pearson.
+NOTE: Wrote bigcorr (13 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=bigcorr
+
+NOTE: PROC PRINT completed: 13 observations printed, 14 variables

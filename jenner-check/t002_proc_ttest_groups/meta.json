@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_proc_ttest_groups",
+  "source_file": "1/PROC TTEST to Compare Groups.sas",
+  "source_blob_sha": "fe95c81e433e1a26bf45e41fcf02f07bf59d4051",
+  "source_commit": "ea9984e662b9ced3e682031d92b09ea361685da2",
+  "tier": "real_data",
+  "notes": "Two-sample TTEST with CLASS Group comparing Treatment vs Control on Change. Mock German datalines: 30 rows."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_one_sample_ttest",
+  "source_file": "1/One-Sample t Test.sas",
+  "source_blob_sha": "eda6b5e50dfbc5872f14b879458381da3a1f61b1",
+  "source_commit": "ea9984e662b9ced3e682031d92b09ea361685da2",
+  "tier": "real_data",
+  "notes": "One-sample t-test of body temperature against H0=98.6 (Mackowiak et al. 1992); pairs the UNIVARIATE histograms with a TTEST h0= test. Mock NormTemp datalines: 36 rows."
+}

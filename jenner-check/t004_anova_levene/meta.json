@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_anova_levene",
+  "source_file": "2/Test Levene---DiagramaCajas.sas",
+  "source_blob_sha": "d2a8cbe2bbdfbea02e99c33bc3c6b4640e8e2496",
+  "source_commit": "ea9984e662b9ced3e682031d92b09ea361685da2",
+  "tier": "real_data",
+  "notes": "One-way ANOVA with Levene's test for homogeneity of variance, plus PROC MEANS by class and PROC SGPLOT vbox. Mock Garlic: 40 rows, 4 fertilizer levels."
+}

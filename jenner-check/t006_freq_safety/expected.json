@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-05-11T13:59:20Z",
+  "_captured_run_id": "r_019e175106447473a7bc3884a0c7a01c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.Safety",
+    "NOTE: PROC FREQ"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_freq_safety",
+  "source_file": "7/Examinar distribuciones.sas",
+  "source_blob_sha": "ef6ebed902fd513d81777a77a9fc1b43e6b0c4e4",
+  "source_commit": "ea9984e662b9ced3e682031d92b09ea361685da2",
+  "tier": "real_data",
+  "notes": "PROC FREQ over four categorical variables (Unsafe, Type, Region, Size). Mock Safety: 30 rows."
+}
